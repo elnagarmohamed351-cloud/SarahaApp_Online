@@ -1,0 +1,37 @@
+{
+  "name": "projectstructure",
+  "version": "1.0.0",
+  "main": "./src/main.js",
+  "type": "module",
+  "engines": {
+    "node": "22.20.0"
+  },
+  "scripts": {
+    "start:dev": "cross-env NODE_ENV=development  node --watch-path=. ./src/main.js",
+    "start:prod": "cross-env NODE_ENV=production  node  ./src/main.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "argon2": "^0.44.0",
+    "axios": "^1.14.0",
+    "bcrypt": "^6.0.0",
+    "cloudinary": "^2.9.0",
+    "cors": "^2.8.6",
+    "cross-env": "^10.1.0",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "express-rate-limit": "^8.3.2",
+    "geoip-lite": "^1.4.10",
+    "google-auth-library": "^10.6.1",
+    "joi": "^18.0.2",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.2.4",
+    "multer": "^2.1.1",
+    "mysql2": "^3.16.0",
+    "nodemailer": "^8.0.4",
+    "redis": "^5.11.0"
+  }
+}
